@@ -7,7 +7,7 @@
 <p align="center">Your tasks, goals, habits, and Apple Calendar in one calm Mac app, plus a secretary that reads them, tells you what to do first, files what you jot down, and nudges you before things slip. It runs on <strong>your own</strong> Claude Code or Codex, with your own subscription.</p>
 
 <p align="center">
-  <a href="https://github.com/B0yangWong/Horizon-Releases/releases/download/v0.4.1/Horizon-0.4.1-macOS-universal.zip"><strong>Download for Mac</strong></a> |
+  <a href="https://github.com/B0yangWong/Horizon-Releases/releases/download/v0.5.0/Horizon-0.5.0-macOS-universal.zip"><strong>Download for Mac</strong></a> |
   <a href="#meet-your-secretary">The secretary</a> |
   <a href="#set-it-up-in-two-minutes">Set up AI</a> |
   <a href="#the-planner-underneath">Planner features</a> |
@@ -49,9 +49,28 @@ Then click the person icon at the top right of Horizon (or open **Settings → S
 
 The secretary is **off until you turn it on**, and everything else in Horizon works without it.
 
-**What leaves your Mac:** while the secretary is on, each request sends what that job needs to Anthropic (Claude Code) or OpenAI (Codex) through the tool you chose: the relevant tasks with their notes, steps, and attached text or pictures; your lists, goals, categories, and habits; your Apple Calendar events (if connected) from a year back to two years ahead; your “About me”; the secretary's memories; and recent chat messages. Their terms and privacy policies apply. Horizon runs the tool with its own tools, plug-ins (MCP servers), and saved sessions turned off. Turn the secretary off at any time and nothing more is sent. Details: [Privacy](PRIVACY.md).
+**What leaves your Mac:** while the secretary is on, each request sends what that job needs to Anthropic (Claude Code) or OpenAI (Codex) through the tool you chose: the relevant tasks with their notes, steps, and attached text or pictures; your lists, goals, categories, and habits; your Apple Calendar events (if connected) from a year back to two years ahead; your “About me”; the secretary's memories; recent chat messages; and, only when you ask about your days or write a look back, the journal pages that question needs (see [Journal](#journal)). Their terms and privacy policies apply. Horizon runs the tool with its own tools, plug-ins (MCP servers), and saved sessions turned off. Turn the secretary off at any time and nothing more is sent. Details: [Privacy](PRIVACY.md).
 
 **Already live in Claude Code or Codex?** Settings → Secretary → **Add to Claude Code / Add to Codex** lets those tools, when *you* use them in Terminal, look at your Horizon tasks and make the changes you ask for.
+
+## Journal
+
+A page for each day, kept apart from your tasks: you write, Horizon doesn't fill it in.
+
+- **Write freely** with bold, italic, underline, strikethrough and text sizes, using the Mac's own shortcuts (⌘B, ⌘I, ⌘U, ⇧⌘X, ⌘+ / ⌘−). Saved as you type.
+- **Mark the day** with one tap in the circle beside the date: how it went (done, halfway, missed, and five arrows from way up to way down), feelings (24 emoji), what the day held, and moments. Marks draw themselves in.
+- **See the month:** a dot under every day you wrote (or its mark), click to open it.
+- **Look back** at a week or a month: each day's mark in a row, days written, the marks that came up most, and, if you ask, a short look back from the secretary.
+- **Ask the secretary about your days** in the chat (“how was last week?”, “when did I last go to the library?”). It reads only the pages that question needs, and you can stop it from reading the journal at all in Settings → Secretary.
+
+<p align="center"><img src="images/journal-en.jpg" width="900" alt="A journal page with a getting-better mark, bold text, and the week's look back with the secretary's short summary"></p>
+
+<details>
+<summary>All the marks</summary>
+
+<p align="center"><img src="images/journal-marks-en.jpg" width="760" alt="The mark picker: how it went, feelings, what the day held, and moments"></p>
+
+</details>
 
 ## The Planner Underneath
 
@@ -72,6 +91,7 @@ The secretary works on top of a complete, fast, native to-do app that is pleasan
 | Calendar | Day, week, and month views; drag tasks onto the grid to schedule them. Two-way sync with a “Horizon” calendar in Apple Calendar (optional). |
 | Search and Undo | ⌘F finds tasks, goals, habits, lists, and calendar events; ⌘Z takes back deletes, completions, moves, and check-ins. |
 | Backups and updates | An automatic backup plus one copy for each of the last 7 days; JSON export. Signed in-app updates. |
+| Journal | A page a day with formatting and marks, a month view, and week or month look backs (see [Journal](#journal)). |
 | Comfort | English or Chinese, dates as words or dates, text size 85–150%, full keyboard navigation in task lists. |
 
 <p align="center"><img src="images/review-en.jpg" width="900" alt="Review for this month: tasks done each day, categories, goal progress"></p>
@@ -95,13 +115,13 @@ The secretary works on top of a complete, fast, native to-do app that is pleasan
 
 </details>
 
-All screenshots use invented, in-memory sample data with Apple Calendar turned off; they contain no personal data. The secretary chat is a real answer to that sample data. The task panel, search, goals, calendar, and habits screenshots come from 0.3.0 and look the same today.
+All screenshots use invented, in-memory sample data with Apple Calendar turned off; they contain no personal data. The secretary chat and the journal look back are real answers to that sample data. The task panel, search, goals, calendar, and habits screenshots come from 0.3.0 and look the same today.
 
 ## Install
 
-**0.4.1 preview · macOS 15 or later · Universal (Apple silicon + Intel) · free for personal use.**
+**0.5.0 preview · macOS 15 or later · Universal (Apple silicon + Intel) · free for personal use.**
 
-1. Download [Horizon-0.4.1-macOS-universal.zip](https://github.com/B0yangWong/Horizon-Releases/releases/download/v0.4.1/Horizon-0.4.1-macOS-universal.zip) from the [latest release](https://github.com/B0yangWong/Horizon-Releases/releases/latest). GitHub's “Source code” archives are documentation, not the app.
+1. Download [Horizon-0.5.0-macOS-universal.zip](https://github.com/B0yangWong/Horizon-Releases/releases/download/v0.5.0/Horizon-0.5.0-macOS-universal.zip) from the [latest release](https://github.com/B0yangWong/Horizon-Releases/releases/latest). GitHub's “Source code” archives are documentation, not the app.
 2. Unzip it and move `Horizon.app` into Applications (in-app updates need it there).
 3. Open it. Horizon is ad-hoc signed, without Developer ID or Apple notarization, so macOS may block the first launch. If you trust the download, use only the manual exception in [Apple's instructions](https://support.apple.com/en-us/102445). If macOS says the app is damaged or will harm your computer, stop and report it. Do not disable system security checks.
 4. Horizon asks once for notifications (reminders). Calendar, microphone, and reading other apps' selections are asked for only when you first use them. All optional.

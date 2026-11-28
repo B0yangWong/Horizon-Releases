@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.5.0 — Journal
+
+- **Journal:** a page for each day in the sidebar, apart from your tasks. Bold, italic, underline, strikethrough and text sizes with the Mac's shortcuts (⌘B, ⌘I, ⌘U, ⇧⌘X, ⌘+ / ⌘−), its own undo, saved as you type. Pasted text takes the journal's look and follows light and dark mode.
+- **Marks:** a circle beside the date takes a mark for the day: how it went (done, halfway, missed, five arrows from way up to way down), 24 feelings, what the day held, and moments. Arrows grow from a dot; the rest spring in.
+- **Month view and look back:** a dot under each day written (or its mark); a week or month at a glance with each day's mark, days written and the most common marks, plus, on request, a short look back from the secretary, kept on your Mac.
+- **The secretary and the journal:** ask about your days in the chat and it reads only the pages that question needs, picked on your Mac by the dates and words in it, and may ask once to look further back. Nothing from the journal goes with any other request. Settings → Secretary → “Let the secretary read the journal” turns it off.
+- **Chat history:** messages stay 90 days; older ones are archived to a readable file per month in Horizon's folder before they're removed.
+- Backups include the journal. Tests and code tidied for what comes next.
+
+中文：新增**日记**：左侧栏的独立页面，每天一页，和任务分开。支持加粗、斜体、下划线、删除线和字号，快捷键与 Mac 一致（⌘B、⌘I、⌘U、⇧⌘X、⌘+ / ⌘−），有独立的撤销，边写边保存。日期旁可以**打标记**：进展（完成、做了一半、没做到和五个方向的箭头）、24 个心情表情、做了什么、时刻，放上时带动画。**月视图**在写过的日子下显示一个点或标记；**回顾**面板按周或月显示每天的标记、写了几天、最常用的标记，还可以让秘书写一段简短回顾并保存在本机。**秘书读日记**只在你问起自己的日子时，而且只读需要的几篇（由 Horizon 在本机按问题里的日期和词挑选，必要时秘书可再要一次），其他请求不带任何日记；可在“设置 → 秘书”关闭。**聊天记录**保留 90 天，更早的会先按月存成本机可读文件再删除。备份包含日记。
+
 ## 0.4.1 — The secretary speaks your language
 
 - The secretary now answers in the language Horizon is set to. Before, its instructions defaulted to Chinese, so it could reply in Chinese in the English interface. If you write to it in another language, it follows you.

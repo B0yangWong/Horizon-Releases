@@ -2,7 +2,7 @@
 
 ## Compatibility
 
-- Download: `Horizon-0.4.1-macOS-universal.zip`.
+- Download: `Horizon-0.5.0-macOS-universal.zip`.
 - Includes native `arm64` and `x86_64` executables for Apple silicon and Intel Macs.
 - Both executable slices have a macOS 15.0 minimum deployment target. This is a build target, not a claim of testing every supported OS.
 - Checked on the development Apple silicon Mac. Intel hardware, older macOS, and a separate clean Mac have not been tested.
@@ -52,7 +52,7 @@ Optional settings on the same page: About me and term dates, how often it may wr
 Download `SHA256SUMS.txt` from the same release. In Terminal, change to the download folder and run:
 
 ```sh
-shasum -a 256 Horizon-0.4.1-macOS-universal.zip
+shasum -a 256 Horizon-0.5.0-macOS-universal.zip
 ```
 
 Compare the result with the ZIP's entry in `SHA256SUMS.txt`. This detects disagreement with the published file; it is not a security audit or Apple approval. In-app updates are additionally checked against the developer's signing key.

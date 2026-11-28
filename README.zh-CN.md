@@ -7,7 +7,7 @@
 <p align="center">任务、目标、习惯和苹果日历放在一个安静的 Mac 应用里，再配一位秘书：它读懂这些内容，告诉你先做什么，帮你归档随手记下的事，在事情被拖掉之前提醒你。它用的是<strong>你自己的</strong> Claude Code 或 Codex 和你自己的订阅。</p>
 
 <p align="center">
-  <a href="https://github.com/B0yangWong/Horizon-Releases/releases/download/v0.4.1/Horizon-0.4.1-macOS-universal.zip"><strong>下载 Mac 版</strong></a> |
+  <a href="https://github.com/B0yangWong/Horizon-Releases/releases/download/v0.5.0/Horizon-0.5.0-macOS-universal.zip"><strong>下载 Mac 版</strong></a> |
   <a href="#认识你的秘书">认识秘书</a> |
   <a href="#两分钟接上-ai">接上 AI</a> |
   <a href="#底下是一个完整的待办应用">待办功能</a> |
@@ -49,9 +49,28 @@ Horizon **没有自己的 AI 服务，不用 API 密钥，也不卖 AI 订阅。
 
 秘书**默认关闭，需要你自己打开**；不打开秘书，Horizon 的其他功能照常使用。
 
-**哪些内容会离开你的 Mac：**秘书打开期间，每次请求会通过你选的工具，把这项工作需要的内容发送给 Anthropic（Claude Code）或 OpenAI（Codex）：相关任务及其备注、步骤、附件文字或图片；你的清单、目标、类别和习惯；苹果日历日程（如果已连接，范围是过去一年到未来两年）；你写的“关于我”；秘书的记忆；以及最近的聊天记录。这些数据适用对方的条款和隐私政策。Horizon 调用工具时会关闭它自带的工具、插件（MCP 服务器）和会话保存。随时关闭秘书，就不会再发送任何内容。详见[隐私说明](PRIVACY.md)。
+**哪些内容会离开你的 Mac：**秘书打开期间，每次请求会通过你选的工具，把这项工作需要的内容发送给 Anthropic（Claude Code）或 OpenAI（Codex）：相关任务及其备注、步骤、附件文字或图片；你的清单、目标、类别和习惯；苹果日历日程（如果已连接，范围是过去一年到未来两年）；你写的“关于我”；秘书的记忆；最近的聊天记录；以及只在你问起自己的日子或写回顾时，那个问题需要的几篇日记（见[日记](#日记)）。这些数据适用对方的条款和隐私政策。Horizon 调用工具时会关闭它自带的工具、插件（MCP 服务器）和会话保存。随时关闭秘书，就不会再发送任何内容。详见[隐私说明](PRIVACY.md)。
 
 **平时就在用 Claude Code 或 Codex？**在“设置 → 秘书”里点**添加到 Claude Code / 添加到 Codex**，之后*你*在终端里使用它们时，它们就能查看你的 Horizon 任务，并按你的要求修改。
+
+## 日记
+
+每天一页，和任务分开：由你来写，Horizon 不替你填。
+
+- **自由书写**：加粗、斜体、下划线、删除线、字号调整，快捷键和 Mac 一致（⌘B、⌘I、⌘U、⇧⌘X、⌘+ / ⌘−），边写边自动保存。
+- **给这一天打个标记**：点日期旁的圆圈，一下选好。分为进展（完成、做了一半、没做到，以及从明显上升到明显下降的五个箭头）、心情（24 个表情）、做了什么、时刻四类，放上去时有绘制动画。
+- **月视图**：写过的日子下面有一个点（打了标记就显示标记），点一下就能打开那天。
+- **回顾**一周或一个月：每天的标记排成一排、写了几天、最常用的标记；需要的话，还可以让秘书写一段简短回顾。
+- **在聊天里问秘书你的日子**（“我上周过得怎么样？”“我上次去图书馆是哪天？”）。它只读这个问题需要的几篇，也可以在“设置 → 秘书”里完全关闭它读日记。
+
+<p align="center"><img src="images/journal-en.jpg" width="900" alt="带“在变好”标记和加粗文字的日记页，以及秘书写的一周回顾"></p>
+
+<details>
+<summary>全部标记</summary>
+
+<p align="center"><img src="images/journal-marks-en.jpg" width="760" alt="标记选择框：进展、心情、做了什么、时刻"></p>
+
+</details>
 
 ## 底下是一个完整的待办应用
 
@@ -72,6 +91,7 @@ Horizon **没有自己的 AI 服务，不用 API 密钥，也不卖 AI 订阅。
 | 日历 | 日、周、月视图，把任务拖到时间格上排程。可与苹果日历里的“Horizon”日历双向同步（可选）。 |
 | 搜索与撤销 | ⌘F 搜索任务、目标、习惯、清单和日程；⌘Z 撤销删除、完成、移动和打卡。 |
 | 备份与更新 | 一个自动备份，加上最近 7 天每天一份；可导出 JSON。经过签名校验的应用内更新。 |
+| 日记 | 每天一页，可排版、可打标记，有月视图和一周、一个月的回顾（见[日记](#日记)）。 |
 | 使用细节 | 中文或英文界面，日期显示为“后天”或具体日期，文字大小 85%–150%，任务列表可完全用键盘操作。 |
 
 <p align="center"><img src="images/review-en.jpg" width="900" alt="本月回顾：每天完成数、类别和目标进度"></p>
@@ -99,13 +119,13 @@ Horizon **没有自己的 AI 服务，不用 API 密钥，也不卖 AI 订阅。
 
 </details>
 
-所有截图都使用内存中的虚构示例数据，并关闭了苹果日历，不含个人资料。秘书对话是它对这些示例数据的真实回答。任务面板、搜索、目标、月历和习惯的截图来自 0.3.0，现在的外观相同。
+所有截图都使用内存中的虚构示例数据，并关闭了苹果日历，不含个人资料。秘书对话和日记回顾是它对这些示例数据的真实回答。任务面板、搜索、目标、月历和习惯的截图来自 0.3.0，现在的外观相同。
 
 ## 安装
 
-**0.4.1 预览版 · macOS 15 或更高 · 通用版（Apple 芯片 + Intel）· 个人使用免费。**
+**0.5.0 预览版 · macOS 15 或更高 · 通用版（Apple 芯片 + Intel）· 个人使用免费。**
 
-1. 从[最新版本页](https://github.com/B0yangWong/Horizon-Releases/releases/latest)下载 [Horizon-0.4.1-macOS-universal.zip](https://github.com/B0yangWong/Horizon-Releases/releases/download/v0.4.1/Horizon-0.4.1-macOS-universal.zip)。GitHub 自动生成的“Source code”压缩包只是文档，不是应用。
+1. 从[最新版本页](https://github.com/B0yangWong/Horizon-Releases/releases/latest)下载 [Horizon-0.5.0-macOS-universal.zip](https://github.com/B0yangWong/Horizon-Releases/releases/download/v0.5.0/Horizon-0.5.0-macOS-universal.zip)。GitHub 自动生成的“Source code”压缩包只是文档，不是应用。
 2. 解压后把 `Horizon.app` 拖进“应用程序”（应用内更新需要它放在那里）。
 3. 打开应用。Horizon 为临时本地签名，没有 Apple 开发者身份签名或公证，首次打开可能被系统拦截。确认信任这个下载后，只按 [Apple 官方说明](https://support.apple.com/zh-cn/102445)手动允许。如果系统提示“已损坏”或“将损害你的电脑”，请停止并反馈。不要关闭系统安全检查。
 4. Horizon 会询问一次通知权限（用于提醒）。日历、麦克风、读取其他 app 的选中内容都只在第一次用到时询问，全部可选。
