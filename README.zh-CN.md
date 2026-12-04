@@ -7,7 +7,7 @@
 <p align="center">任务、目标、习惯和苹果日历放在一个安静的 Mac 应用里，再配一位秘书：它读懂这些内容，告诉你先做什么，帮你归档随手记下的事，在事情被拖掉之前提醒你。它用的是<strong>你自己的</strong> Claude Code 或 Codex 和你自己的订阅。</p>
 
 <p align="center">
-  <a href="https://github.com/B0yangWong/Horizon-Releases/releases/download/v0.6.0/Horizon-0.6.0-macOS-universal.zip"><strong>下载 Mac 版</strong></a> |
+  <a href="https://github.com/ThinkingL1kePhilosophist/Horizon-Releases/releases/download/v0.6.1/Horizon-0.6.1-macOS-universal.zip"><strong>下载 Mac 版</strong></a> |
   <a href="#认识你的秘书">认识秘书</a> |
   <a href="#两分钟接上-ai">接上 AI</a> |
   <a href="#底下是一个完整的待办应用">待办功能</a> |
@@ -141,9 +141,9 @@ Horizon **没有自己的 AI 服务，不用 API 密钥，也不卖 AI 订阅。
 
 ## 安装
 
-**0.5.0 预览版 · macOS 15 或更高 · 通用版（Apple 芯片 + Intel）· 个人使用免费。**
+**0.6.1 预览版 · macOS 15 或更高 · 通用版（Apple 芯片 + Intel）· 个人使用免费。**
 
-1. 从[最新版本页](https://github.com/B0yangWong/Horizon-Releases/releases/latest)下载 [Horizon-0.5.0-macOS-universal.zip](https://github.com/B0yangWong/Horizon-Releases/releases/download/v0.6.0/Horizon-0.6.0-macOS-universal.zip)。GitHub 自动生成的“Source code”压缩包只是文档，不是应用。
+1. 从[最新版本页](https://github.com/ThinkingL1kePhilosophist/Horizon-Releases/releases/latest)下载 [Horizon-0.6.1-macOS-universal.zip](https://github.com/ThinkingL1kePhilosophist/Horizon-Releases/releases/download/v0.6.1/Horizon-0.6.1-macOS-universal.zip)。GitHub 自动生成的“Source code”压缩包只是文档，不是应用。
 2. 解压后把 `Horizon.app` 拖进“应用程序”（应用内更新需要它放在那里）。
 3. 打开应用。Horizon 为临时本地签名，没有 Apple 开发者身份签名或公证，首次打开可能被系统拦截。确认信任这个下载后，只按 [Apple 官方说明](https://support.apple.com/zh-cn/102445)手动允许。如果系统提示“已损坏”或“将损害你的电脑”，请停止并反馈。不要关闭系统安全检查。
 4. Horizon 会询问一次通知权限（用于提醒）。日历、麦克风、读取其他 app 的选中内容都只在第一次用到时询问，全部可选。
@@ -173,7 +173,7 @@ Horizon **没有自己的 AI 服务，不用 API 密钥，也不卖 AI 订阅。
 
 Horizon 是供单台 Mac 使用的预览版：没有 iPhone 版、多台 Mac 同步、苹果“提醒事项”集成或协作功能。秘书只能在 Horizon 运行时主动发消息，水平取决于你选的模型，也可能出错。日期识别基于简单规则，会在添加前先显示识别结果。
 
-[报告问题或提建议](https://github.com/B0yangWong/Horizon-Releases/issues/new/choose)时，请写明应用版本、macOS 版本和用虚构内容复现的步骤。Issue 是公开的：不要附上真实任务、日历详情、聊天记录、备份文件或含个人信息的截图。安全漏洞请看[安全说明](SECURITY.md)，更新内容见[更新记录](CHANGELOG.md)。
+[报告问题或提建议](https://github.com/ThinkingL1kePhilosophist/Horizon-Releases/issues/new/choose)时，请写明应用版本、macOS 版本和用虚构内容复现的步骤。Issue 是公开的：不要附上真实任务、日历详情、聊天记录、备份文件或含个人信息的截图。安全漏洞请看[安全说明](SECURITY.md)，更新内容见[更新记录](CHANGELOG.md)。
 
 ## 使用条款
 

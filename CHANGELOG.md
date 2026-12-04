@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.1 — New address
+
+- The project moved to [github.com/ThinkingL1kePhilosophist/Horizon-Releases](https://github.com/ThinkingL1kePhilosophist/Horizon-Releases). Horizon now checks for updates there; nothing else changes. Old links still lead here for now.
+
+中文：项目地址改为 github.com/ThinkingL1kePhilosophist/Horizon-Releases，Horizon 改从新地址检查更新，其他没有变化。旧链接暂时仍会自动跳转到这里。
+
 ## 0.6.0 — Study
 
 - **Study:** a new page in the sidebar with a timer that counts down or up, on a task or on its own. Start from the page or from any task (“Start Studying”). Switch either way mid-stretch: counting up keeps the time so far; counting down asks how long (hours, and minutes in tens) and keeps the total. A comet lap and a ripple when a stretch starts.

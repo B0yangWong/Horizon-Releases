@@ -7,7 +7,7 @@
 <p align="center">Your tasks, goals, habits, and Apple Calendar in one calm Mac app, plus a secretary that reads them, tells you what to do first, files what you jot down, and nudges you before things slip. It runs on <strong>your own</strong> Claude Code or Codex, with your own subscription.</p>
 
 <p align="center">
-  <a href="https://github.com/B0yangWong/Horizon-Releases/releases/download/v0.6.0/Horizon-0.6.0-macOS-universal.zip"><strong>Download for Mac</strong></a> |
+  <a href="https://github.com/ThinkingL1kePhilosophist/Horizon-Releases/releases/download/v0.6.1/Horizon-0.6.1-macOS-universal.zip"><strong>Download for Mac</strong></a> |
   <a href="#meet-your-secretary">The secretary</a> |
   <a href="#set-it-up-in-two-minutes">Set up AI</a> |
   <a href="#the-planner-underneath">Planner features</a> |
@@ -137,9 +137,9 @@ All screenshots use invented, in-memory sample data with Apple Calendar turned o
 
 ## Install
 
-**0.5.0 preview · macOS 15 or later · Universal (Apple silicon + Intel) · free for personal use.**
+**0.6.1 preview · macOS 15 or later · Universal (Apple silicon + Intel) · free for personal use.**
 
-1. Download [Horizon-0.5.0-macOS-universal.zip](https://github.com/B0yangWong/Horizon-Releases/releases/download/v0.6.0/Horizon-0.6.0-macOS-universal.zip) from the [latest release](https://github.com/B0yangWong/Horizon-Releases/releases/latest). GitHub's “Source code” archives are documentation, not the app.
+1. Download [Horizon-0.6.1-macOS-universal.zip](https://github.com/ThinkingL1kePhilosophist/Horizon-Releases/releases/download/v0.6.1/Horizon-0.6.1-macOS-universal.zip) from the [latest release](https://github.com/ThinkingL1kePhilosophist/Horizon-Releases/releases/latest). GitHub's “Source code” archives are documentation, not the app.
 2. Unzip it and move `Horizon.app` into Applications (in-app updates need it there).
 3. Open it. Horizon is ad-hoc signed, without Developer ID or Apple notarization, so macOS may block the first launch. If you trust the download, use only the manual exception in [Apple's instructions](https://support.apple.com/en-us/102445). If macOS says the app is damaged or will harm your computer, stop and report it. Do not disable system security checks.
 4. Horizon asks once for notifications (reminders). Calendar, microphone, and reading other apps' selections are asked for only when you first use them. All optional.
@@ -169,7 +169,7 @@ Tasks, goals, habits, attachments, the secretary's chat and memories, and backup
 
 Horizon is a preview for one Mac: no iPhone app, sync between Macs, Apple Reminders integration, or collaboration. The secretary can only write while Horizon is running, is only as good as the model you pick, and can be wrong. Date recognition follows simple rules and shows what it understood before adding.
 
-For [bug reports and ideas](https://github.com/B0yangWong/Horizon-Releases/issues/new/choose), include your app version, macOS version, and steps using invented content. Issues are public: never attach real tasks, calendar details, chat transcripts, backups, or personal screenshots. See [Security](SECURITY.md) for vulnerabilities and [Changelog](CHANGELOG.md) for what's new.
+For [bug reports and ideas](https://github.com/ThinkingL1kePhilosophist/Horizon-Releases/issues/new/choose), include your app version, macOS version, and steps using invented content. Issues are public: never attach real tasks, calendar details, chat transcripts, backups, or personal screenshots. See [Security](SECURITY.md) for vulnerabilities and [Changelog](CHANGELOG.md) for what's new.
 
 ## Terms
 
