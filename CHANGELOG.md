@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.6.0 — Study
+
+- **Study:** a new page in the sidebar with a timer that counts down or up, on a task or on its own. Start from the page or from any task (“Start Studying”). Switch either way mid-stretch: counting up keeps the time so far; counting down asks how long (hours, and minutes in tens) and keeps the total. A comet lap and a ripple when a stretch starts.
+- **The ring:** each hour counting up is a lap in its own color, far apart in hue from the lap before, laid over it 10% darker. The digits change one at a time, quietly. A floating timer matches it and, locked, stays above other windows.
+- **Breaks and away:** one break length of your own; when a break ends, the Dock icon bounces once or until you're back. The timer pauses on its own when the screen locks, the Mac sleeps, or you've been away a while (15 minutes unless you change it).
+- **Goal, streak and calendar:** a daily goal in hours and minutes, a streak that lights up when today's study starts, and a month calendar shaded by time studied, with the day's time when you point at it. Each stretch can take a mark for how it felt.
+- **Tasks keep their place:** a task with no date isn't added to My Day just because you studied it; after a stretch, “Decide Later” leaves it as it was. Starting the task you're already studying just opens the page.
+- **Review:** page back through weeks and months. Point at a day to see what you finished; study time as a bar a day (each task's time on a week, the total on a month), with the change on the period before. A goal finished shows at 100% only in the week or month it was finished. Parts with nothing in them are left out.
+- **Journal:** the size you pick becomes the size new pages start in; line spacing from 1.0 to 2.0, kept for every page; a settings button by the page for text size, whether the secretary may read the journal, and exporting all days, this year or this month as PDF or Markdown. The ✨ button on journal pages is gone.
+- **Secretary:** each request carries one line on your study time (today, this week, and the three things studied most). See [Privacy](PRIVACY.md).
+- The sidebar keeps room for its labels at larger text sizes. Backups include study stretches.
+
+中文：新增**学习**页：可对任务倒计时或正计时，也可以单独计时；从学习页或任何任务（“开始学习”）开始。中途可互相切换：转正计时带上已学时间，转倒计时先问要多久（小时和以 10 分钟为一档的分钟），总时长照常累计。开始时有彗星绕圈和波纹。正计时**每满一小时一圈**，每圈换一种与上一圈色相相差很远的颜色，叠在调暗 10% 的上一圈上；数字逐位安静地变化；悬浮小窗同步，锁上后停在最上面。**休息**时长自定，结束时 Dock 图标跳一下或一直跳到你回来；锁屏、睡眠或离开一段时间（默认 15 分钟）会**自动暂停**。有以小时和分钟设定的**每日目标**、开始学习时点亮的**连续天数**、按学习时长深浅显示并可悬停看时长的**月历**，每段学习可打心情标记。没有截止日期的任务不会因为学了而被加进“我的一天”，学完可选“**之后再说**”；正在学的任务再点开始只会打开学习页。**回顾**可往前翻周和月：指向某天看完成了什么；学习时长按天显示为柱状图（按周时列出各任务时长，按月只显示总时长），并显示与上期相比的变化；已完成的目标只在完成的那一期显示 100%；没有内容的部分自动隐藏。**日记**：选过的字号成为新页面的默认字号；行距 1.0–2.0，设一次每页都用；页面旁新增设置按钮，可设字号、是否允许秘书读日记，并把全部、今年或本月的日记导出为 PDF 或 Markdown；去掉了日记页的 ✨ 按钮。**秘书**的每次请求会带一行学习摘要（今天、本周，以及学得最多的三件事），详见隐私说明。文字放大时侧边栏会留够宽度。备份包含学习记录。
+
 ## 0.5.0 — Journal
 
 - **Journal:** a page for each day in the sidebar, apart from your tasks. Bold, italic, underline, strikethrough and text sizes with the Mac's shortcuts (⌘B, ⌘I, ⌘U, ⇧⌘X, ⌘+ / ⌘−), its own undo, saved as you type. Pasted text takes the journal's look and follows light and dark mode.

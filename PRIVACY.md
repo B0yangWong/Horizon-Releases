@@ -10,16 +10,16 @@ Everything else that can leave your Mac goes through features you turn on yourse
 
 Since 0.4.0, Horizon runs outside the macOS App Sandbox (the secretary needs to start the Claude Code or Codex tool you installed). Its files are:
 
-- `~/Library/Application Support/Horizon/default.store` (with `-wal` and `-shm` files): goals, lists, tasks, steps, notes, due dates, scheduled times, reminders, repeat rules, categories, habits, check-ins, activity timestamps, journal pages and their marks, the secretary's chat messages, memories, and working rules.
+- `~/Library/Application Support/Horizon/default.store` (with `-wal` and `-shm` files): goals, lists, tasks, steps, notes, due dates, scheduled times, reminders, repeat rules, categories, habits, check-ins, activity timestamps, journal pages and their marks, study stretches (when, how long, the task's name, and the mark you gave), the secretary's chat messages, memories, and working rules.
 - `~/Library/Application Support/Horizon/Materials/`: files and pictures you attach to task notes or paste into the chat.
 - `~/Library/Application Support/Horizon/Backups/` (or a folder you choose): the automatic backup file, plus the first backup of each of the last 7 days. Backups are readable JSON with all of the above except attached files (pasted text is included); restoring keeps one extra copy named “before restore”.
 - `~/Library/Application Support/Horizon/Chat Archive/`: chat messages older than 90 days, one readable Markdown file per month (see below).
-- `~/Library/Preferences/app.horizon.mac.plist`: settings, including the “About me” text and term dates you give the secretary, and the journal look backs the secretary wrote for you (at most 60).
+- `~/Library/Preferences/app.horizon.mac.plist`: settings, including the “About me” text and term dates you give the secretary, the journal look backs the secretary wrote for you (at most 60), and the study timer that's running (its times and the task's name), so it carries on after you quit.
 - `~/Library/Application Support/Horizon/tools.sock`: a local connection point used only if you add Horizon to your own Claude Code or Codex (see below). Only your macOS user account can open it.
 
-Chat messages stay in the app for 90 days (a conversation you cleared, a week). Before they are removed, they are appended to that month's file in `Chat Archive`; if the file can't be written, nothing is removed. The archive stays on your Mac and is never sent anywhere; delete it whenever you like. Attachments of tasks completed more than a month ago are cleaned up. Journal pages are kept until you delete them, and are included in backups.
+Chat messages stay in the app for 90 days (a conversation you cleared, a week). Before they are removed, they are appended to that month's file in `Chat Archive`; if the file can't be written, nothing is removed. The archive stays on your Mac and is never sent anywhere; delete it whenever you like. Attachments of tasks completed more than a month ago are cleaned up. Journal pages and study stretches are kept until you delete them, and are included in backups.
 
-Neither the database nor backups or exports are encrypted by Horizon. An exported or backup file contains all your goals and tasks in readable form: keep it somewhere private, and never attach it to public issues. macOS FileVault, Time Machine, and disk permissions are separate from the app.
+Neither the database nor backups or exports are encrypted by Horizon. An exported or backup file contains all your goals and tasks in readable form, and a journal export (PDF or Markdown, saved where you choose) contains your journal pages: keep it somewhere private, and never attach it to public issues. macOS FileVault, Time Machine, and disk permissions are separate from the app.
 
 **Coming from 0.3.0 or earlier:** on first launch, 0.4.0 copies the database, backups, and settings out of the old sandbox folder `~/Library/Containers/app.horizon.mac/` and leaves that folder unchanged. Once you've checked everything is there, you can delete the old folder yourself.
 
@@ -41,13 +41,18 @@ Requests are made when you ask something, when you open a task brief, and on its
 
 ## Journal
 
-Journal pages and marks are stored only in Horizon's database on your Mac and in its backups. With the secretary on and **Settings → Secretary → “Let the secretary read the journal”** on (the default), journal text is sent only in these cases, and only the pages needed:
+Journal pages and marks are stored only in Horizon's database on your Mac and in its backups. With the secretary on and **“Let the secretary read the journal”** on (the default; in Settings → Secretary and in the journal's own settings), journal text is sent only in these cases, and only the pages needed:
 
 - **A chat question about your days** (it mentions the journal, a mood, a past day, “what happened”, and so on): Horizon picks the matching pages on your Mac, by the dates and words in the question, at most about 3,000 characters. If they aren't enough, the secretary may ask once for a date range or keywords, and Horizon sends those pages.
-- **The ✨ button on a journal page:** that day and the week before.
 - **“Write a Look Back”** in the journal's look-back panel: that week's or month's pages (at most 5,000 characters), once; the result is kept on your Mac.
 
 Any other chat question carries only one line saying that a journal exists and its date range. Check-ins, briefs, quick-capture filing, task reads and every other request carry nothing from the journal. Turn the setting off and no journal text is sent at all.
+
+## Study
+
+Study stretches stay in Horizon's database on your Mac and in its backups. With the secretary on, each of its requests carries one line about your study: today's and this week's time, and the names of the three tasks you studied most this week. Nothing else about your study is sent; with the secretary off, nothing is.
+
+To pause on its own when you're away, the study timer listens for the screen locking and the Mac sleeping, and every 20 seconds asks macOS how long it has been since the last key press or click. It learns only that number of seconds, never what was typed or clicked, and only while a stretch is running.
 
 ## Quick Capture and Bringing Content Along
 
@@ -95,7 +100,9 @@ GitHub issues and attachments can be public. Use invented tasks and goals, and r
 
 Horizon 在本机工作，没有 Horizon 账户、广告、统计上传或云同步。Horizon 自己只向 GitHub 发两种请求：每天检查一次新版本（“设置 → 通用 → 自动检查更新”，可关闭），以及在你选择安装时下载更新；这些请求不包含任务或个人内容，但和任何网络请求一样，GitHub 能看到你的 IP 地址。其他可能离开 Mac 的内容，都来自你自己打开的功能：AI 秘书、苹果日历和语音随手记。
 
-**日记：**日记和标记只保存在本机资料库和备份里。秘书打开且“设置 → 秘书 → 允许秘书读日记”开着（默认）时，日记只会在这几种情况下发送，而且只发需要的几篇：你在聊天里问起自己的日子（提到日记、心情、过去某天、“怎么了”等），由 Horizon 在本机按问题里的日期和词挑出相关的几篇，最多约 3000 字，不够时秘书可以再要一次指定日期或关键词的日记；在日记页点 ✨，发送那天和之前一周；在回顾面板点“写一段回顾”，发送那一周或那个月的日记（最多 5000 字），只发一次，结果保存在本机。其他聊天问题只带一行“有日记、从哪天到哪天”的说明；主动提醒、简报、随手记归档、读任务等所有其他请求都不带任何日记内容。关闭这个开关，就完全不发送日记。
+**日记：**日记和标记只保存在本机资料库和备份里。秘书打开且“允许秘书读日记”开着（默认；在“设置 → 秘书”和日记自己的设置里都能改）时，日记只会在这几种情况下发送，而且只发需要的几篇：你在聊天里问起自己的日子（提到日记、心情、过去某天、“怎么了”等），由 Horizon 在本机按问题里的日期和词挑出相关的几篇，最多约 3000 字，不够时秘书可以再要一次指定日期或关键词的日记；在回顾面板点“写一段回顾”，发送那一周或那个月的日记（最多 5000 字），只发一次，结果保存在本机。其他聊天问题只带一行“有日记、从哪天到哪天”的说明；主动提醒、简报、随手记归档、读任务等所有其他请求都不带任何日记内容。关闭这个开关，就完全不发送日记。日记可以导出为 PDF 或 Markdown，文件保存在你选的位置，不加密。
+
+**学习：**学习记录只保存在本机资料库和备份里，正在进行的计时（时间和任务名）保存在设置文件里，退出后能接着算。秘书打开时，每次请求会带一行学习摘要：今天和本周学了多久，以及本周学得最多的三个任务的名字；其他学习内容不会发送，秘书关闭时什么都不发。为了在你离开时自动暂停，计时进行中会留意锁屏和睡眠，并每 20 秒向 macOS 询问距离上次按键或点击过了多少秒；只得到这个秒数，不会知道你按了什么、点了什么。
 
 **本机资料：**从 0.4.0 起，Horizon 不再运行在 App 沙盒中（秘书需要启动你安装的 Claude Code 或 Codex）。资料库、秘书的聊天和记忆在 `~/Library/Application Support/Horizon/default.store`，附件在同目录的 `Materials/`，备份在 `Backups/`（或你选的位置，保留一个自动备份文件和最近 7 天每天一份），设置（包括给秘书的“关于我”）在 `~/Library/Preferences/app.horizon.mac.plist`。聊天消息在应用里保留 90 天（清空的对话一周），删除前会追加到 `Chat Archive/` 里当月的 Markdown 文件，写不进去就不删；存档只在本机，不会发送，可以随时自行删除。秘书写的日记回顾（最多 60 份）保存在设置文件里。资料库、备份和导出文件都不单独加密，请妥善保管，不要附在公开 Issue 里。从 0.3.0 升级时，0.4.0 首次启动会把资料从旧沙盒目录 `~/Library/Containers/app.horizon.mac/` 复制出来，原目录保持不变，确认无误后可自行删除。
 
